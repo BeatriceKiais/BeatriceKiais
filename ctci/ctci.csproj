@@ -43,6 +43,14 @@
       <Project>{3f2df0fa-d7a0-479b-b720-3ab7411e9539}</Project>
       <Name>Ch 01. Arrays and Strings</Name>
     </ProjectReference>
+    <ProjectReference Include="..\Ch 02. Linked Lists\Ch 02. Linked Lists.csproj">
+      <Project>{d1ace913-9486-4cdc-b980-a5f848a67108}</Project>
+      <Name>Ch 02. Linked Lists</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Ch 05. Bit Manipulation\Ch 05. Bit Manipulation.csproj">
+      <Project>{6515f74f-66c6-414d-b5ec-10260aad473c}</Project>
+      <Name>Ch 05. Bit Manipulation</Name>
+    </ProjectReference>
     <ProjectReference Include="..\ctci.Contracts\ctci.Contracts.csproj">
       <Project>{d1b538b9-de81-4fff-93b2-a958ed2ce4da}</Project>
       <Name>ctci.Contracts</Name>
