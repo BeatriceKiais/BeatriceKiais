@@ -51,6 +51,10 @@
       <Project>{6515f74f-66c6-414d-b5ec-10260aad473c}</Project>
       <Name>Ch 05. Bit Manipulation</Name>
     </ProjectReference>
+    <ProjectReference Include="..\Ch 10. Sorting and Searching\Ch 10. Sorting and Searching.csproj">
+      <Project>{90d56a57-cead-42f8-a978-bc2d33530e0e}</Project>
+      <Name>Ch 10. Sorting and Searching</Name>
+    </ProjectReference>
     <ProjectReference Include="..\ctci.Contracts\ctci.Contracts.csproj">
       <Project>{d1b538b9-de81-4fff-93b2-a958ed2ce4da}</Project>
       <Name>ctci.Contracts</Name>
